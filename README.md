@@ -52,3 +52,6 @@ Analysis and more documentation for the new vectors can be found in this [report
 
 ### License
 All work contained in this package is licensed under the Apache License, Version 2.0. See the include LICENSE file.
+
+## Reproduction note (Paperstein)
+The paper's headline results (word analogy 71.7% total, 300d, 6B-42B token corpora, 400k vocab) need far more than 8 GB RAM and 30 min on 4 CPUs. `demo.sh` (text8, 50d) runs under that budget but is not the paper's setting, so its scores are not comparable to the paper's.
